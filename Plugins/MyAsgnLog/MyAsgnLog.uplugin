@@ -1,0 +1,17 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "My Assignment 10 Log Plugin",
+  "Description": "과제 10 로그 플러그인",
+  "Category": "NBC",
+  "CreatedBy": "Yujin",
+  "CanContainContent": true,
+  "Modules": [
+    {
+      "Name": "MyAssignmentLog",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
